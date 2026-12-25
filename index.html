@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e18">
+  <title>王冠与部落 · 竖版肉鸽冲锋</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.a0708bbdd8.css">
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-sword" viewBox="0 0 24 24"><path d="M14.6 3.2 20.8 9.4 9 21.2H2.8V15L14.6 3.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10.6 7.2 16.8 13.4M4.4 16.8 7.2 19.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-bow" viewBox="0 0 24 24"><path d="M5 3c8.4 2 13 6.6 15 15M5 3l3.8 15M8.6 6.4c6 2.4 8.6 6 10.4 11.6M16.8 15.6 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-guard" viewBox="0 0 24 24"><path d="M12 2.6 20 5.6v6.2c0 4.6-2.8 7.8-8 9.6-5.2-1.8-8-5-8-9.6V5.6L12 2.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.4v9.2M8 10.4h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-bird" viewBox="0 0 24 24"><path d="M3 14c4-7 9-8 18-5-4 1-6 3-7 6-2-2-5-2-7 1-1 2-2 3-4 4 2-3 2-5 0-6Z" fill="currentColor"/><path d="M13 7c3-3 6-4 9-3-2 1-3 3-3 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-magic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2.2 2.2M16.8 16.8 19 19M19 5l-2.2 2.2M7.2 16.8 5 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12.4 2.2c.7 4-2.5 5.1-2.5 8.4 0 1-.8 1.7-1.7 1.7-1 0-1.8-.8-1.8-1.8 0-.5.2-.9.4-1.3-2.6 2-4 4.6-4 7 0 3.5 2.8 5.4 5.9 5.4 4.6 0 7.8-3 7.8-7.2 0-4.2-2.6-7.4-4.3-10.2.7 3-1.3 5-1.3 5 0-3.1.4-4.8 1.5-7Z" fill="currentColor"/></symbol>
+    <symbol id="i-water" viewBox="0 0 24 24"><path d="M12 2.6C9 7 5.2 11.2 5.2 15.2A6.8 6.8 0 0 0 12 22a6.8 6.8 0 0 0 6.8-6.8C18.8 11.2 15 7 12 2.6Z" fill="currentColor"/><path d="M9.2 15.4c0 1.8 1.2 3.1 2.8 3.1" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h9.2c2.2 0 3.2-1 3.2-2.4S14.4 3 13 3M2 12h15.6c1.9 0 2.8 1 2.8 2.3 0 1.4-1.1 2.5-2.4 2.5M5 16h8.2c1.8 0 2.8 1 2.8 2.4 0 2.7-3.7 2.6-4.8 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-earth" viewBox="0 0 24 24"><path d="M2.5 20 9 7l3.8 6.2L15.5 9 22 20H2.5Z" fill="currentColor"/><path d="M7.2 14.2 9 12l1.8 2.2" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.3-9.2-8.8C1.4 8.6 3.6 5 7 5c2 0 3.7 1 5 2.7C13.3 6 15 5 17 5c3.4 0 5.6 3.6 4.2 7.2C19.5 16.7 12 21 12 21Z" fill="currentColor"/></symbol>
+    <symbol id="i-gem" viewBox="0 0 24 24"><path d="M7.5 3h9L22 9l-10 11.3L2 9l5.5-6Z" fill="currentColor"/><path d="M2 9h20M7.5 3 12 20.3 16.5 3M8.5 9l3.5 3.4L15.5 9" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="M2.5 7.2 7 11l5-7 5 7 4.5-3.8L19.6 20H4.4L2.5 7.2Z" fill="currentColor"/><circle cx="12" cy="15.4" r="1.7" fill="rgba(255,255,255,.5)"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.6c3.2-1.1 6.2-.7 9 1.1 2.8-1.8 5.8-2.2 9-1.1v13.1c-3.2-1.1-6.2-.7-9 1.1-2.8-1.8-5.8-2.2-9-1.1V5.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.7v13.1" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="5.2" y="4" width="4.6" height="16" rx="1.4" fill="currentColor"/><rect x="14.2" y="4" width="4.6" height="16" rx="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5 20 12 7 19.5v-15Z" fill="currentColor"/></symbol>
+    <symbol id="i-skull" viewBox="0 0 24 24"><path d="M12 2.5c-5 0-8.5 3.4-8.5 8 0 2.6 1.3 4.8 3.5 6v3.4c0 1 .8 1.6 1.7 1.6h6.6c.9 0 1.7-.6 1.7-1.6V17c2.2-1.2 3.5-3.4 3.5-6.5 0-4.6-3.5-8-8.5-8Z" fill="currentColor"/><circle cx="8.7" cy="11.3" r="2.1" fill="#10121c"/><circle cx="15.3" cy="11.3" r="2.1" fill="#10121c"/><path d="M12 14.2 10.7 17h2.6L12 14.2Z" fill="#10121c"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 3v18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M6 4.5c4.2-2 7.4 2.3 12.5.3v8c-5.1 2-8.3-2.3-12.5-.3v-8Z" fill="currentColor"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 8.4v7.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <div id="app">
+    <div id="stage">
+      <canvas id="game" width="720" height="1280" aria-label="王冠与部落游戏画面"></canvas>
+      <div id="vignette" aria-hidden="true"></div>
+      <div id="hurtFlash" aria-hidden="true"></div>
+
+      <div id="hud" class="hidden" aria-hidden="true">
+        <div class="hud-top">
+          <div class="hud-bars">
+            <div class="bar hp">
+              <div id="hpFill" class="fill hp-fill"></div>
+              <div id="shieldFill" class="fill shield-fill"></div>
+              <div id="hpText" class="bar-text">300 / 300</div>
+            </div>
+            <div class="bar xp">
+              <div id="xpFill" class="fill xp-fill"></div>
+              <div id="lvlText" class="bar-text">Lv.1</div>
+            </div>
+          </div>
+          <div class="hud-actions">
+            <div class="gems"><svg class="ic"><use href="#i-gem"></use></svg><span id="gemText">0</span></div>
+            <button id="btnPause" class="icon-btn" aria-label="暂停游戏"><svg class="ic"><use href="#i-pause"></use></svg></button>
+          </div>
+        </div>
+        <div class="hud-progress">
+          <span id="chapterText">第 1 章</span>
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill"></div>
+            <i class="prog-mark" style="left:33.333%"></i>
+            <i class="prog-mark" style="left:66.667%"></i>
+            <i class="prog-mark" style="left:100%"></i>
+          </div>
+        </div>
+        <div id="bossBar" class="boss-bar hidden">
+          <div id="bossName" class="boss-name"></div>
+          <div class="boss-hp"><div id="bossFill"></div></div>
+        </div>
+        <div id="synergyRow" class="synergy-row"></div>
+      </div>
+
+      <div id="hint" class="hidden">左右拖动屏幕 / 方向键移动 · 武器会自动攻击</div>
+
+      <section id="title" class="screen">
+        <div class="title-inner">
+          <svg class="crest-svg" viewBox="0 0 160 186" aria-hidden="true">
+            <defs>
+              <linearGradient id="crestGold" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fff0b8"/><stop offset=".45" stop-color="#e7bd63"/><stop offset="1" stop-color="#9a6b27"/>
+              </linearGradient>
+              <linearGradient id="crestBlue" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#284a86"/><stop offset="1" stop-color="#0e1b39"/>
+              </linearGradient>
+            </defs>
+            <path d="M80 6 148 29v64c0 39-26 66-68 83C38 159 12 132 12 93V29L80 6Z" fill="url(#crestBlue)" stroke="url(#crestGold)" stroke-width="6"/>
+            <path d="M80 20 134 38v54c0 31-20 53-54 68-34-15-54-37-54-68V38L80 20Z" fill="none" stroke="rgba(255,235,180,.35)" stroke-width="2"/>
+            <path d="M42 79c17 9 27 9 38 0 11 9 21 9 38 0l-7 34H49l-7-34Z" fill="url(#crestGold)"/>
+            <path d="M48 71 55 52l14 13 11-22 11 22 14-13 7 19-64 2Z" fill="url(#crestGold)"/>
+            <circle cx="80" cy="98" r="6" fill="#b52f3e"/>
+            <path d="M80 111v29M68 126h24" fill="none" stroke="url(#crestGold)" stroke-width="5" stroke-linecap="round"/>
+            <path d="M43 44 64 65" fill="none" stroke="rgba(255,245,210,.8)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M117 44 96 65" fill="none" stroke="rgba(255,245,210,.8)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div class="kicker">原创中世纪王国 · 竖版肉鸽冲锋</div>
+          <h1>王冠<span>与</span>部落</h1>
+          <p class="subtitle">王国远征 · 部落试炼</p>
+          <div class="title-actions">
+            <button id="btnStart" class="btn primary">开始冒险</button>
+            <div class="title-minor">
+              <button id="btnHelpTitle" class="btn ghost">玩法说明</button>
+              <button id="btnSoundTitle" class="btn ghost" aria-label="切换音效">音效：开</button>
+            </div>
+          </div>
+          <div id="bestLine" class="best-line">尚未出征</div>
+          <p class="credit">原创美术与代码 · 玩法灵感来自经典竖版动作肉鸽</p>
+        </div>
+      </section>
+
+      <section id="help" class="overlay hidden" aria-label="玩法说明">
+        <div class="panel help-panel">
+          <h2>玩法说明</h2>
+          <p class="sub">一位骑士，一面战旗，一条通往王座的古道。</p>
+          <div class="help-list">
+            <div><b>移动</b><span>左右拖动屏幕，或按 ← → / A D；骑士会自动前进。</span></div>
+            <div><b>战斗</b><span>五种武器会自动攻击靠近的敌人：剑士、弓手、盾卫、猎鹰、法师。</span></div>
+            <div><b>卡牌</b><span>升级后三选一；获得同一武器/元素印记会累计到 2 / 4 / 6 层，激活协同。顶部一排图标与数字就是当前层数（剑弓盾鹰法 / 火水风土）。</span></div>
+            <div><b>元素</b><span>烈焰灼烧、寒潮减速、疾风攻速与暴击、磐石减伤与震荡。</span></div>
+            <div><b>补给</b><span>每章途中会遇到部落补给站，用宝石购买卡牌或回复生命。</span></div>
+            <div><b>首领</b><span>每章有两位精英和一位首领；击败首领可进入下一章。</span></div>
+            <div><b>提示</b><span>红色圆圈和长条是首领攻击的落点，变色前离开即可躲开。</span></div>
+          </div>
+          <div class="actions"><button id="btnHelpClose" class="btn primary block">明白了</button></div>
+        </div>
+      </section>
+
+      <section id="pause" class="overlay hidden" aria-label="暂停">
+        <div class="panel pause-panel">
+          <h2>暂停</h2>
+          <p class="sub" id="pauseSub">第 1 章 · 休息一下</p>
+          <div class="actions">
+            <button id="btnResume" class="btn primary block">继续冒险</button>
+            <button id="btnHelpPause" class="btn block">玩法说明</button>
+            <button id="btnSoundPause" class="btn block">音效：开</button>
+            <button id="btnEndRun" class="btn ghost block">结束本局</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="card" class="overlay hidden" aria-label="选择卡牌">
+        <div class="panel card-panel">
+          <h2 id="cardTitle">升级！选择一张卡牌</h2>
+          <p class="sub" id="cardSub">卡牌会立刻生效</p>
+          <div id="cardList" class="card-list"></div>
+        </div>
+      </section>
+
+      <section id="shop" class="overlay hidden" aria-label="部落补给站">
+        <div class="panel shop-panel">
+          <h2>部落补给站</h2>
+          <p class="sub">用冒险中收集的宝石换取力量。<span id="shopGems" class="shop-gems">宝石 0</span></p>
+          <div id="shopList" class="card-list"></div>
+          <div class="actions"><button id="btnShopContinue" class="btn block">继续冒险</button></div>
+        </div>
+      </section>
+
+      <section id="chapter" class="overlay hidden" aria-label="章节完成">
+        <div class="panel chapter-panel">
+          <h2 id="chapterTitle">章节完成</h2>
+          <p class="sub" id="chapterSub">王国的道路又向前延伸了一段</p>
+          <div id="chapterStats" class="stat-grid"></div>
+          <div class="actions">
+            <button id="btnNextChapter" class="btn primary block">继续深入</button>
+            <button id="btnEndChapter" class="btn ghost block">结束本局</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="result" class="overlay hidden" aria-label="本局结算">
+        <div class="panel result-panel">
+          <h2 id="resultTitle">本局结束</h2>
+          <p class="sub" id="resultSub"></p>
+          <div id="resultStats" class="stat-grid"></div>
+          <div class="actions">
+            <button id="btnAgain" class="btn primary block">再次冲锋</button>
+            <button id="btnResultTitle" class="btn ghost block">返回标题</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <script src="./game.53cb4925b9.js"></script>
+</body>
+</html>
